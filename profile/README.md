@@ -26,7 +26,7 @@ each in its own git worktree. You read what it changed, and one merge lands it.
 <br />
 
 ```sh
-brew tap dockazor/tap && brew trust dockazor/tap && brew install --cask dockazor
+brew install --cask dockazor/tap/dockazor
 ```
 
 Free, with no sign-up. For Macs with Apple silicon, macOS 14.4 or later.
