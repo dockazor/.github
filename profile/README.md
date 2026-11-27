@@ -31,6 +31,7 @@ brew install --cask dockazor/tap/dockazor
 
 Free, with no sign-up. For Macs with Apple silicon, macOS 14.4 or later.
 
+- **Agent orchestration.** Give one goal to several agents: a lead agent plans, an agent in each git worktree builds its part, and they talk on a board you read and write to, across repositories.
 - **Every agent's own CLI.** Dockazor starts it in a terminal and never calls a model API itself, so your sign-in, your config and your limits stay yours.
 - **One notification when an agent needs you**, and a mark on two worktrees that change the same lines before either is merged.
 - **Nothing sent to us but update checks.** Any git remote, or none. [Every network request](https://www.dockazor.com/network/) is listed.
