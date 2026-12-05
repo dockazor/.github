@@ -7,7 +7,7 @@
 
 ### Run coding agents in parallel on your Mac.
 
-Claude Code, Codex, OpenCode, Cursor Agent, Gemini CLI or any CLI agent,<br />
+Claude Code, Codex, OpenCode, Grok Build (formerly Cursor), Gemini CLI or any CLI agent,<br />
 each in its own git worktree. You read what it changed, and one merge lands it.
 
 [**Download for Mac**](https://www.dockazor.com/download/) &nbsp;&middot;&nbsp; [dockazor.com](https://www.dockazor.com) &nbsp;&middot;&nbsp; [Docs](https://www.dockazor.com/docs/) &nbsp;&middot;&nbsp; [Guides](https://www.dockazor.com/guides/) &nbsp;&middot;&nbsp; [Changelog](https://www.dockazor.com/changelog/)
@@ -17,7 +17,7 @@ each in its own git worktree. You read what it changed, and one merge lands it.
 <a href="https://www.dockazor.com">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/dockazor/.github/main/profile/assets/dockazor-window-dark.png">
-    <img src="https://raw.githubusercontent.com/dockazor/.github/main/profile/assets/dockazor-window-light.png" alt="The Dockazor window: projects and worktrees in the sidebar, a Claude Code chat in the middle, and the New Chat menu offering Claude Code, Codex, Gemini CLI, OpenCode and Cursor Agent." width="100%">
+    <img src="https://raw.githubusercontent.com/dockazor/.github/main/profile/assets/dockazor-window-light.png" alt="The Dockazor window: projects and worktrees in the sidebar, a Claude Code chat in the middle, and the New Chat menu offering Claude Code, Codex, Gemini CLI, OpenCode and Grok Build (formerly Cursor)." width="100%">
   </picture>
 </a>
 
