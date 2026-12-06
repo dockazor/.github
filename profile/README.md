@@ -29,7 +29,7 @@ each in its own git worktree. You read what it changed, and one merge lands it.
 brew install --cask dockazor/tap/dockazor
 ```
 
-Free, with no sign-up. For Macs with Apple silicon, macOS 14.4 or later.
+Free to start, with no sign-up. For Macs with Apple silicon, macOS 14.4 or later.
 
 - **Agent orchestration.** Give one goal to several agents: a lead agent plans, an agent in each git worktree builds its part, and they talk on a board you read and write to, across repositories.
 - **Conflicts found before the merge.** Two worktrees that change the same lines are marked in the sidebar before either is merged.
