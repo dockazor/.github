@@ -10,7 +10,7 @@
 Claude Code, Codex, OpenCode, Grok Build (formerly Cursor), or Antigravity,<br />
 each in its own git worktree. You read what it changed, and one merge lands it.
 
-[**Download for Mac**](https://www.dockazor.com/download/) &nbsp;&middot;&nbsp; [dockazor.com](https://www.dockazor.com) &nbsp;&middot;&nbsp; [Docs](https://www.dockazor.com/docs/) &nbsp;&middot;&nbsp; [Guides](https://www.dockazor.com/guides/) &nbsp;&middot;&nbsp; [Changelog](https://www.dockazor.com/changelog/)
+[**Download for Mac**](https://www.dockazor.com/download/) &nbsp;&middot;&nbsp; [dockazor.com](https://www.dockazor.com) &nbsp;&middot;&nbsp; [Docs](https://www.dockazor.com/docs/) &nbsp;&middot;&nbsp; [Features](https://www.dockazor.com/features/) &nbsp;&middot;&nbsp; [Changelog](https://www.dockazor.com/changelog/)
 
 <br />
 
@@ -43,8 +43,14 @@ Free to start, with no sign-up. For Macs with Apple silicon, macOS 14.4 or later
 - **Nothing sent to us but update checks.** Any git remote, or none. [Every network request](https://www.dockazor.com/network/) is listed.
 
 The source is not published. Your work never depends on it: worktrees and branches are plain git, and the agents are their own CLIs.
-
 <div align="center">
 <br />
-<sub>Made by developers who work in it: <a href="https://github.com/diananeculai">Diana Neculai</a> and <a href="https://github.com/stefanneculai">Stefan Neculai</a>.</sub>
+
+[X](https://x.com/dockazorapp) &nbsp;&middot;&nbsp;
+[Bluesky](https://bsky.app/profile/dockazor.com) &nbsp;&middot;&nbsp;
+[LinkedIn](https://www.linkedin.com/company/dockazor) &nbsp;&middot;&nbsp;
+[YouTube](https://www.youtube.com/@dockazor)
+
+<sub>Made by developers who work in it: <a href="https://github.com/diananeculai">Diana
+Neculai</a> and <a href="https://github.com/stefanneculai">Stefan Neculai</a>.</sub>
 </div>
