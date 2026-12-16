@@ -17,7 +17,8 @@ each in its own git worktree. You read what it changed, and one merge lands it.
 <a href="https://www.dockazor.com">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/dockazor/.github/main/profile/assets/dockazor-window-dark.png">
-    <img src="https://raw.githubusercontent.com/dockazor/.github/main/profile/assets/dockazor-window-light.png" alt="The Dockazor window: projects and worktrees in the sidebar, a Claude Code chat in the middle, and the New Chat menu offering Claude Code, Codex, Antigravity, OpenCode and Grok Build (formerly Cursor)." width="100%">
+    <img src="https://raw.githubusercontent.com/dockazor/.github/main/profile/assets/dockazor-window-light.png" alt="The Dockazor window: Codex
+     drafting release notes while other agent sessions are open in separate worktrees." width="100%">
   </picture>
 </a>
 
