@@ -8,7 +8,7 @@
 ### Run coding agents in parallel on your Mac.
 
 Claude Code, Codex, OpenCode, Grok Build (formerly Cursor), or Antigravity,<br />
-each in its own git worktree. You read what it changed, and one merge lands it.
+each task in its own git worktree. You read what it changed, and one merge lands it.
 
 [**Download for Mac**](https://www.dockazor.com/download/) &nbsp;&middot;&nbsp; [dockazor.com](https://www.dockazor.com) &nbsp;&middot;&nbsp; [Docs](https://www.dockazor.com/docs/) &nbsp;&middot;&nbsp; [Features](https://www.dockazor.com/features/) &nbsp;&middot;&nbsp; [Changelog](https://www.dockazor.com/changelog/)
 
